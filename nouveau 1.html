@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simulation Consommation</title>
+
+<script>
+
+function genererDonnees(){
+
+let electricite = Math.floor(Math.random()*3000)+200;
+let eau = Math.floor(Math.random()*200)+10;
+
+let etat="OK";
+
+if(electricite>2000){
+etat="ALERTE";
+}
+
+document.getElementById("electricite").innerHTML = electricite + " W";
+document.getElementById("eau").innerHTML = eau + " L";
+document.getElementById("etat").innerHTML = etat;
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h1>Simulation Consommation</h1>
+
+<p>Electricité : <span id="electricite">0 W</span></p>
+
+<p>Eau : <span id="eau">0 L</span></p>
+
+<p>Etat : <span id="etat">-</span></p>
+
+<button onclick="genererDonnees()">Random</button>
+
+</body>
+</html>
